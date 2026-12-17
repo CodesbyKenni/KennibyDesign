@@ -1,5 +1,5 @@
 - 🤘🏾 Hey, I’m @KennibyDesign
 - 🎨  My hobbies include painting, designing, and coding
-- 🌱 I’m currently implementing my skills in designing and developing websites
-- 💞️ I’m looking to collaborate on website designs and website developments
-- 📫 How to reach me by email: kennibydesign@gmail.com
+- 👩🏾‍💻 I’m currently designing and developing websites
+- 🫱🏾‍🫲🏿 I’m looking to collaborate on website designs and website developments
+- 📧 Connect with me at: kennibydesign@gmail.com
